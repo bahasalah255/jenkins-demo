@@ -17,5 +17,11 @@ pipeline {
                 sh 'test -f Jenkinsfile'
             }
         }
+        stage('Docker') {
+            steps {
+                sh 'docker version'
+                sh 'docker run --rm hello-world'
+            }
+        }
     }
 }
